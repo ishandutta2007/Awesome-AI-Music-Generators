@@ -63,6 +63,7 @@
 
 ### Advanced & Specialized Platforms 🛠️
 
+- [RapVideo AI Rap Music Video Generator](https://rapvideo.si/blog/who-is-bulin-47) - Online AI rap maker, hip-hop creator guide, and music video generator.
 **Other notable mentions**: Voicemod AI Music, Suno (implied), and various genre-specific tools.
 
 ---
