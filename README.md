@@ -63,6 +63,8 @@
 
 ### Advanced & Specialized Platforms 🛠️
 
+- **[Make Me Rap](https://makemerap.com/)** — Free browser AI rap lyrics, rhyme/syllable flow studio & 16-step Web Audio hip-hop beat maker (SaaS with free browser tools + optional one-time $9.99 15s lip-synced rap video export; MIT meter/beat toolkit at [soler-yang/rap-meter-beat-kit](https://github.com/soler-yang/rap-meter-beat-kit)).
+
 **Other notable mentions**: Voicemod AI Music, Suno (implied), and various genre-specific tools.
 
 ---
