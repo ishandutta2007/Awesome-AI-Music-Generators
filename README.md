@@ -63,6 +63,8 @@
 
 ### Advanced & Specialized Platforms 🛠️
 
+- **[Name in Tune](https://nameintune.com/)** — SaaS for personalized English song gifts from names and memories, with editable lyrics, paid MP3/WAV recordings, and private gift pages. One-time packs start at $9; new accounts receive two preview credits.
+
 **Other notable mentions**: Voicemod AI Music, Suno (implied), and various genre-specific tools.
 
 ---
