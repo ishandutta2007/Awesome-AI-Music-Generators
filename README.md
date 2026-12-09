@@ -53,6 +53,7 @@
 | **[Soundful](https://soundful.com/)** | 💎 High-quality AI music generator focused on commercial use and professional sound design. | Starts at $4.99/mo. | 1 MP3 download/mo | $7.5M Revenue / $4M+ Funding |
 | **[Beatoven.ai](https://www.beatoven.ai/)** | 🧘 AI composer specializing in background music and mood-based generation for videos and podcasts. | Starts at $6/mo. | Unlimited generation (no downloads) | $8M Valuation / $2.5M ARR |
 | **[Boomy](https://boomy.com/)** | 🚀 Easy-to-use platform for creating and releasing AI-generated songs with distribution options. | Starts at $9.99/mo. | 25 song saves, 1 release | $5.38M Funding |
+| **[USONG](https://usong.app/)** | 🎙️ Mobile-first AI song & cover app (iOS & Android Beta) built around singing original songs in your own voice. | Freemium (In-app credits/plans) | Free custom voice (V5+), starter credits & Daily Check-in credits | Indie |
 | **[SOUNDRAW](https://soundraw.io/)** | 🎬 Professional AI music platform focused on royalty-free tracks for videos, games, and content with fine-grained control. | Starts at ~$11/mo. | Unlimited preview (no downloads) | $5M Funding |
 | **[Mubert](https://mubert.com/)** | 🎨 Generative music platform creating endless royalty-free tracks and soundscapes using AI. | Starts at ~$14/mo. | 25 generations / 5 downloads (requires attribution) | $2.6M Funding |
 | **[AIVA](https://www.aiva.ai/)** | 🏛️ Pioneering AI composer capable of creating emotional and cinematic music in various genres. | Starts at €15/mo. | 3 downloads/mo (non-commercial) | $2.48M Funding |
