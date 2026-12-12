@@ -50,6 +50,7 @@
 | **[Suno](https://suno.com/)** | 🌟 Leading AI music generator known for high-quality full songs, viral hits, and extensive style library. | Starts at $10/mo. | 50 daily credits (~10 songs) | $5.4B Valuation / $300M ARR |
 | **[Udio](https://www.udio.com/)** | 🔥 Top-tier AI music generator known for realistic vocals, strong prompt adherence, and excellent stem separation. | Starts at $10/mo. | 10 daily + 100 monthly credits | $5.4B Valuation / $3.1M ARR |
 | **[Mureka](https://www.mureka.ai/)** | 🌐 Creative platform built on MusiCoT, generating complete songs with full vocal/lyrics/style customization. | Paid packs / subscription | Limited daily credits (~2-3 songs) | $100M+ Parent ARR (Kunlun Tech) |
+| **[Songdio](https://songdio.ai/)** | Hosted SaaS platform for creating music from text prompts. | [See website](https://songdio.ai/) | Not verified | Not verified |
 | **[Soundful](https://soundful.com/)** | 💎 High-quality AI music generator focused on commercial use and professional sound design. | Starts at $4.99/mo. | 1 MP3 download/mo | $7.5M Revenue / $4M+ Funding |
 | **[Beatoven.ai](https://www.beatoven.ai/)** | 🧘 AI composer specializing in background music and mood-based generation for videos and podcasts. | Starts at $6/mo. | Unlimited generation (no downloads) | $8M Valuation / $2.5M ARR |
 | **[Boomy](https://boomy.com/)** | 🚀 Easy-to-use platform for creating and releasing AI-generated songs with distribution options. | Starts at $9.99/mo. | 25 song saves, 1 release | $5.38M Funding |
