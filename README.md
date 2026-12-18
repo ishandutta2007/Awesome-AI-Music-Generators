@@ -118,6 +118,9 @@
 
 ### Additional Strong Open-Source Options 🚀
 
+- **[IsThisSong.ai & AI Music Fakeprint CLI](https://github.com/isthis-labs/ai-music-fakeprint-cli)** [![GitHub stars](https://img.shields.io/github/stars/isthis-labs/ai-music-fakeprint-cli?style=social&color=white)](https://github.com/isthis-labs/ai-music-fakeprint-cli/stargazers) 🔍  
+  MIT-licensed CLI and free browser-local web tool ([IsThisSong.ai](https://isthissong.ai/), Freemium) for checking whether a track contains AI-generated music or vocals without uploading audio, backed by open [51,717-recording research](https://github.com/isthis-labs/ai-music-research).
+
 - **Many GGUF / quantized versions** of MusicGen, Stable Audio, and Riffusion optimized for local inference. 📦
 - **LangChain + Audiocraft** pipelines for agentic music generation workflows. 🔗
 
