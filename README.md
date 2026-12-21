@@ -71,6 +71,9 @@
 
 ### Dedicated AI Music Generation Projects 🛠️
 
+- **[ACE Music MCP](https://github.com/AceDataCloud/AceMusicMCP)** [![GitHub stars](https://img.shields.io/github/stars/AceDataCloud/AceMusicMCP?style=social&color=white)](https://github.com/AceDataCloud/AceMusicMCP/stargazers)
+  MIT-licensed MCP client for generating songs from prompts or custom lyrics and retrieving results by task ID. Generation uses the metered Ace Data Cloud API.
+
 - **[MusicLM / AudioLM inspired models](https://github.com/google-research/google-research/tree/master/musiclm)** [![GitHub stars](https://img.shields.io/github/stars/google-research/google-research?style=social&color=white)](https://github.com/google-research/google-research/stargazers) 🧠  
   Various open implementations and improvements of Google's music generation research.
 
