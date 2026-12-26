@@ -47,6 +47,7 @@
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Est. Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
+| **[MKRap](https://mkrap.com/)** | Browser-based 48kHz AI rap song & beat generator with custom lyrics; no login, no credit card, no subscription required | Free daily tier; one-time upgrades from $4.90 | 1 free track/day | Indie / Bootstrapped |
 | **[Suno](https://suno.com/)** | 🌟 Leading AI music generator known for high-quality full songs, viral hits, and extensive style library. | Starts at $10/mo. | 50 daily credits (~10 songs) | $5.4B Valuation / $300M ARR |
 | **[Udio](https://www.udio.com/)** | 🔥 Top-tier AI music generator known for realistic vocals, strong prompt adherence, and excellent stem separation. | Starts at $10/mo. | 10 daily + 100 monthly credits | $5.4B Valuation / $3.1M ARR |
 | **[Mureka](https://www.mureka.ai/)** | 🌐 Creative platform built on MusiCoT, generating complete songs with full vocal/lyrics/style customization. | Paid packs / subscription | Limited daily credits (~2-3 songs) | $100M+ Parent ARR (Kunlun Tech) |
